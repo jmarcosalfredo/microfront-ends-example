@@ -18,7 +18,7 @@ microfrontends/
 
 - Angular 20
 - Module Federation (`@angular-architects/module-federation`), stack Webpack (classic)
-- Node.js LTS (recomendado `22.x`)
+- Node.js LTS (recomendado `23.x`)
 
 ## Como rodar
 
